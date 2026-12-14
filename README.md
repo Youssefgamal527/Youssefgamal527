@@ -13,13 +13,13 @@
   <img src="https://komarev.com/ghpvc/?username=Youssefgamal527&label=Profile%20Views&color=19c7a2&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<p align="center">📍 Qena, Egypt</p>
+<p align="center">Qena, Egypt</p>
 
 <p align="center">
   <img src="assets/animated-divider.svg" alt="" width="100%" />
 </p>
 
-## 👨‍💻 About Me
+## About Me
 
 <table>
   <tr>
@@ -31,7 +31,7 @@ I have built an end-to-end customer churn prediction system using **scikit-learn
 
 I completed an AI Engineering internship at **TREND Egypt for Systems** and Machine Learning training at the **National Telecommunication Institute (NTI)**.
 
-🎯 **Seeking opportunities in:** AI Engineering · Machine Learning Engineering · Generative AI
+**Seeking opportunities in:** AI Engineering · Machine Learning Engineering · Generative AI
 
     </td>
     <td width="38%" valign="top">
@@ -40,7 +40,7 @@ I completed an AI Engineering internship at **TREND Egypt for Systems** and Mach
   </tr>
 </table>
 
-## 💼 Experience
+## Experience
 
 ### AI Engineer Intern — TREND Egypt for Systems
 *Jul 2026 – Oct 2026 · Remote*
@@ -50,7 +50,7 @@ I completed an AI Engineering internship at **TREND Egypt for Systems** and Mach
 - Explored AI service integration using **Python and FastAPI** within a multi-service architecture.
 - Collaborated with a technical team to integrate AI capabilities into a practical software application.
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### [Telco-Churn-AI](https://github.com/Youssefgamal527/Telco-Churn-AI) · [Live Demo](https://rawdaelsayed123-telco-churn-ai-project.hf.space/)
 *Apr 2026*
@@ -78,7 +78,7 @@ An AI-powered application integrating Large Language Models (LLMs) into a full-s
 
 **Tools:** Python · FastAPI · Docker · LLMs · RAG · Git · GitHub
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 <p align="center">
   <img src="assets/animated-tech-stack.svg" alt="Animated technology stack" width="100%" />
@@ -106,7 +106,7 @@ An AI-powered application integrating Large Language Models (LLMs) into a full-s
 
 **Core Competencies:** Object-Oriented Programming · Algorithmic Problem Solving (C++, Codeforces)
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Youssefgamal527&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Youssef's GitHub stats" height="165" />
@@ -117,18 +117,18 @@ An AI-powered application integrating Large Language Models (LLMs) into a full-s
   <img src="https://streak-stats.demolab.com/?user=Youssefgamal527&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
-## 🏆 Certifications & Training
+## Certifications & Training
 
 - **AI Engineering Internship Certificate** — TREND Egypt for Systems *(Jul 2026 – Oct 2026)*
 - **Machine Learning for Data Analysis** — National Telecommunication Institute (NTI) *(Mar 2026 – May 2026)*  
   Hands-on training in supervised and unsupervised learning, data preprocessing, model training and evaluation, and Deep Learning fundamentals.
 
-## 🎓 Education
+## Education
 
 **Bachelor of Computer Science** — Menoufia University  
 *2024 – 2028 (Expected)*
 
-## 🌱 Volunteering & Leadership
+## Volunteering & Leadership
 
 ### Founder & Community Leader — Answer Quickly
 *Apr 2025 – Present*
@@ -148,12 +148,12 @@ An AI-powered application integrating Large Language Models (LLMs) into a full-s
 - Developed and maintained a Telegram bot providing organized study materials and academic resources for first- and second-year students.
 - Continuing to expand the platform to additional academic levels and improve accessibility.
 
-## 🌍 Languages
+## Languages
 
 - **Arabic:** Native
 - **English:** B2
 
-## 🤝 Connect With Me
+## Connect With Me
 
 - **LinkedIn:** [linkedin.com/in/youssef-gamal-mowafy](https://www.linkedin.com/in/youssef-gamal-mowafy/)
 - **Email:** [youssefgamalmowafy@gmail.com](mailto:youssefgamalmowafy@gmail.com)
