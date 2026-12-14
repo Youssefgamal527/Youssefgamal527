@@ -1,0 +1,129 @@
+<svg width="900" height="245" viewBox="0 0 900 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated technology stack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="0.55" stop-color="#0B2233"/>
+      <stop offset="1" stop-color="#07332B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#19C7A2"/>
+      <stop offset="0.5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="245" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="898" height="243" rx="21" fill="none" stroke="#19C7A2" stroke-opacity="0.45"/>
+  <text x="450" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">AI Engineering · Machine Learning · Generative AI</text>
+  <rect x="250" y="50" width="400" height="3" rx="2" fill="url(#accent)">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+  
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="2.40s" begin="0.00s" repeatCount="indefinite"/>
+    <rect x="55" y="72" width="180" height="38" rx="19" fill="#161B22" stroke="#3776AB" stroke-width="1.6"/>
+    <circle cx="79" cy="91" r="13" fill="#3776AB">
+      <animate attributeName="r" values="12;13.5;12" dur="2.40s" begin="0.00s" repeatCount="indefinite"/>
+    </circle>
+    <text x="79" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">Py</text>
+    <text x="101" y="96" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">Python</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="2.75s" begin="0.18s" repeatCount="indefinite"/>
+    <rect x="260" y="72" width="180" height="38" rx="19" fill="#161B22" stroke="#F7931E" stroke-width="1.6"/>
+    <circle cx="284" cy="91" r="13" fill="#F7931E">
+      <animate attributeName="r" values="12;13.5;12" dur="2.75s" begin="0.18s" repeatCount="indefinite"/>
+    </circle>
+    <text x="284" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">sk</text>
+    <text x="306" y="96" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">scikit-learn</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="3.10s" begin="0.36s" repeatCount="indefinite"/>
+    <rect x="465" y="72" width="180" height="38" rx="19" fill="#161B22" stroke="#FF6F00" stroke-width="1.6"/>
+    <circle cx="489" cy="91" r="13" fill="#FF6F00">
+      <animate attributeName="r" values="12;13.5;12" dur="3.10s" begin="0.36s" repeatCount="indefinite"/>
+    </circle>
+    <text x="489" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">TF</text>
+    <text x="511" y="96" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">TensorFlow</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="3.45s" begin="0.54s" repeatCount="indefinite"/>
+    <rect x="670" y="72" width="180" height="38" rx="19" fill="#161B22" stroke="#009688" stroke-width="1.6"/>
+    <circle cx="694" cy="91" r="13" fill="#009688">
+      <animate attributeName="r" values="12;13.5;12" dur="3.45s" begin="0.54s" repeatCount="indefinite"/>
+    </circle>
+    <text x="694" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">⚡</text>
+    <text x="716" y="96" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">FastAPI</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="2.40s" begin="0.72s" repeatCount="indefinite"/>
+    <rect x="55" y="124" width="180" height="38" rx="19" fill="#161B22" stroke="#2496ED" stroke-width="1.6"/>
+    <circle cx="79" cy="143" r="13" fill="#2496ED">
+      <animate attributeName="r" values="12;13.5;12" dur="2.40s" begin="0.72s" repeatCount="indefinite"/>
+    </circle>
+    <text x="79" y="147" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">🐳</text>
+    <text x="101" y="148" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">Docker</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="2.75s" begin="0.00s" repeatCount="indefinite"/>
+    <rect x="260" y="124" width="180" height="38" rx="19" fill="#161B22" stroke="#8B5CF6" stroke-width="1.6"/>
+    <circle cx="284" cy="143" r="13" fill="#8B5CF6">
+      <animate attributeName="r" values="12;13.5;12" dur="2.75s" begin="0.00s" repeatCount="indefinite"/>
+    </circle>
+    <text x="284" y="147" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">AI</text>
+    <text x="306" y="148" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">LLM / RAG</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="3.10s" begin="0.18s" repeatCount="indefinite"/>
+    <rect x="465" y="124" width="180" height="38" rx="19" fill="#161B22" stroke="#150458" stroke-width="1.6"/>
+    <circle cx="489" cy="143" r="13" fill="#150458">
+      <animate attributeName="r" values="12;13.5;12" dur="3.10s" begin="0.18s" repeatCount="indefinite"/>
+    </circle>
+    <text x="489" y="147" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">pd</text>
+    <text x="511" y="148" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">Pandas</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="3.45s" begin="0.36s" repeatCount="indefinite"/>
+    <rect x="670" y="124" width="180" height="38" rx="19" fill="#161B22" stroke="#4DABCF" stroke-width="1.6"/>
+    <circle cx="694" cy="143" r="13" fill="#4DABCF">
+      <animate attributeName="r" values="12;13.5;12" dur="3.45s" begin="0.36s" repeatCount="indefinite"/>
+    </circle>
+    <text x="694" y="147" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">np</text>
+    <text x="716" y="148" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">NumPy</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="2.40s" begin="0.54s" repeatCount="indefinite"/>
+    <rect x="55" y="176" width="180" height="38" rx="19" fill="#161B22" stroke="#F05032" stroke-width="1.6"/>
+    <circle cx="79" cy="195" r="13" fill="#F05032">
+      <animate attributeName="r" values="12;13.5;12" dur="2.40s" begin="0.54s" repeatCount="indefinite"/>
+    </circle>
+    <text x="79" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">◆</text>
+    <text x="101" y="200" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">Git</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="2.75s" begin="0.72s" repeatCount="indefinite"/>
+    <rect x="260" y="176" width="180" height="38" rx="19" fill="#161B22" stroke="#E6EDF3" stroke-width="1.6"/>
+    <circle cx="284" cy="195" r="13" fill="#E6EDF3">
+      <animate attributeName="r" values="12;13.5;12" dur="2.75s" begin="0.72s" repeatCount="indefinite"/>
+    </circle>
+    <text x="284" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#0D1117">GH</text>
+    <text x="306" y="200" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">GitHub</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="3.10s" begin="0.00s" repeatCount="indefinite"/>
+    <rect x="465" y="176" width="180" height="38" rx="19" fill="#161B22" stroke="#0F80CC" stroke-width="1.6"/>
+    <circle cx="489" cy="195" r="13" fill="#0F80CC">
+      <animate attributeName="r" values="12;13.5;12" dur="3.10s" begin="0.00s" repeatCount="indefinite"/>
+    </circle>
+    <text x="489" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">DB</text>
+    <text x="511" y="200" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">SQLite</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="3.45s" begin="0.18s" repeatCount="indefinite"/>
+    <rect x="670" y="176" width="180" height="38" rx="19" fill="#161B22" stroke="#F2C811" stroke-width="1.6"/>
+    <circle cx="694" cy="195" r="13" fill="#F2C811">
+      <animate attributeName="r" values="12;13.5;12" dur="3.45s" begin="0.18s" repeatCount="indefinite"/>
+    </circle>
+    <text x="694" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#0D1117">BI</text>
+    <text x="716" y="200" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">Power BI</text>
+  </g>
+</svg>
