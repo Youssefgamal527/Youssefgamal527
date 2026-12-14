@@ -21,9 +21,7 @@
 
 ## About Me
 
-<table>
-  <tr>
-    <td width="62%" valign="top">
+<img align="right" src="assets/animated-neural-network.svg" alt="Animated neural network" width="360" />
 
 Computer Science student at **Menoufia University** (expected 2028) with hands-on experience in machine learning and LLM-based application development.
 
@@ -33,12 +31,7 @@ I completed an AI Engineering internship at **TREND Egypt for Systems** and Mach
 
 **Seeking opportunities in:** AI Engineering · Machine Learning Engineering · Generative AI
 
-    </td>
-    <td width="38%" valign="top">
-      <img src="assets/animated-neural-network.svg" alt="Animated neural network" width="100%" />
-    </td>
-  </tr>
-</table>
+<br clear="right" />
 
 ## Experience
 
